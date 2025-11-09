@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Anime Recommendations</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #0d1117;
+      color: #e6edf3;
+      margin: 0;
+      padding: 0;
+    }
+
+    header {
+      background-color: #161b22;
+      padding: 20px;
+      text-align: center;
+    }
+
+    header h1 {
+      color: #58a6ff;
+      margin: 0;
+    }
+
+    nav {
+      background-color: #21262d;
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      padding: 10px;
+    }
+
+    nav a {
+      color: #c9d1d9;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    nav a:hover {
+      color: #58a6ff;
+    }
+
+    main {
+      padding: 20px;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+
+    .anime-card {
+      background-color: #161b22;
+      border-radius: 10px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.3);
+      overflow: hidden;
+      text-align: center;
+      transition: transform 0.3s;
+    }
+
+    .anime-card:hover {
+      transform: scale(1.03);
+    }
+
+    .anime-card img {
+      width: 100%;
+      height: 300px;
+      object-fit: cover;
+    }
+
+    .anime-card h2 {
+      color: #58a6ff;
+      margin: 10px 0 5px;
+    }
+
+    .anime-card p {
+      font-size: 0.9rem;
+      padding: 0 10px 10px;
+    }
+
+    footer {
+      text-align: center;
+      background-color: #161b22;
+      color: #8b949e;
+      padding: 15px;
+      margin-top: 30px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>My Anime Recommendations</h1>
+  </header>
+
+  <nav>
+    <a href="#">Home</a>
+    <a href="#">Genres</a>
+    <a href="#">Top Rated</a>
+    <a href="#">Contact</a>
+  </nav>
+
+  <main>
+    <div class="anime-card">
+      <img src="One Piece.jpg" alt="One Piece">
+      <h2>One Piece</h2>
+      <p>Follow Monkey D. Luffy and his pirate crew in their quest to find the One Piece and become the Pirate King.</p>
+    </div>
+
+    <div class="anime-card">
+      <img src="111392l.jpg" alt="Demon Slayer">
+      <h2>Demon Slayer</h2>
+      <p>Follow Tanjiro's journey to avenge his family and save his demon-cursed sister.</p>
+    </div>
+
+    <div class="anime-card">
+      <img src="128066l.jpg" alt="Jujutsu Kaisen">
+      <h2>Jujutsu Kaisen</h2>
+      <p>Dark curses, powerful sorcerers, and breathtaking battles — a modern shonen masterpiece.</p>
+    </div>
+
+    <div class="anime-card">
+      <img src="119119l.jpg" alt="Spy x Family">
+      <h2>Spy x Family</h2>
+      <p>A spy, an assassin, and a telepath form an unlikely family in this hilarious action series.</p>
+    </div>
+    
+    <div class="anime-card">
+      <img src="silent.jpg" alt="A Silent Voice">
+      <h2>A Silent Voice</h2>
+      <p>a former bully who seeks redemption by reconnecting with Shouko Nishimiya, the deaf girl he once tormented, and learning to forgive himself.
+      </p>
+    </div>
+    
+    <div class="anime-card">
+      <img src="slime.jpg" alt="The Time I Got Reincarnated As a Slime">
+      <h2>The Time I Got Reincarnated As a Slime</h2>
+      <p>A man is reincarnated in a fantasy world as a slime with unique powers, embarking on a journey to create a new life.</p>
+    </div>
+
+    <div class="anime-card">
+      <img src="Monster.jpg" alt="Monster">
+      <h2>Monster</h2>
+      <p>A psychological thriller about a doctor who saves a boy's life, only to realize the boy grows up to be a serial killer.</p>
+    </div>
+
+    <div class="anime-card">
+      <img src="ReLife.jpg" alt="ReLife">
+      <h2>ReLife</h2>
+      <p>A 27-year-old NEET gets a chance to relive his high school days through a mysterious pill.
+        A heartwarming story about second chances and personal growth.
+      </p>
+    </div>
+
+    <div class="anime-card">
+      <img src="Re-Zero.jpg" alt="Re-Zero">
+      <h2>Re-Zero</h2>
+      <p>Follow Subaru's journey as he discovers the ability to reverse time upon death, facing emotional and physical challenges in a fantasy world.</p>
+    </div>
+
+    <div class="anime-card">
+      <img src="HunterXHunter.jpg" alt="Hunter X Hunter">
+      <h2>Hunter X Hunter</h2>
+      <p>Follow Gon Freecss as he embarks on a journey to become a Hunter and find his missing father.</p>
+    </div>
+
+    <div class="anime-card">
+      <img src="Attack On Titan.jpg" alt="Attack On Titan">
+      <h2>Attack On Titan</h2>
+      <p>Humanity fights for survival against giant creatures in this dark, intense anime.</p>
+    </div>
+    
+    <div class="anime-card">
+      <img src="Steins Gate.jpg" alt="Steins Gate">
+      <h2>Steins Gate</h2>
+      <p>A group of friends accidentally discovers a way to send messages to the past, leading to unforeseen consequences.</p>
+    </div>
+    
+    <div class="anime-card">
+      <img src="Love Is War.jpg" alt="Love Is War">
+      <h2>Love Is War</h2>
+      <p>A high-stakes battle of wits between two student council members who are too proud to confess their feelings.</p>
+    </div>
+
+    <div class="anime-card">
+      <img src="Horimiya.jpg" alt="Horimiya">
+      <h2>Horimiya</h2>
+      <p>A heartwarming story about the relationship between two high school students who discover each other's true selves.</p>
+    </div>
+    <div class="anime-card">
+      <img src="Toradora.jpg" alt="Toradora">
+      <h2>Toradora !</h2>
+      <p>A romantic comedy about two high school students who form an unlikely alliance to help each other with their crushes.</p>
+    </div>
+
+    <div class="anime-card">
+      <img src="Code Geass.jpg" alt="Code Geass">
+      <h2>Code Geass</h2>
+      <p>A high-stakes game of chess unfolds as Lelouch gains the power to command anyone to do his bidding.</p>
+    </div>
+
+    <div class="anime-card">
+      <img src="Frieren- Beyond Journey's End.jpg" alt="Frieren: Beyond Journey's End">
+      <h2>Frieren: Beyond Journey's End</h2>
+      <p>Follow the journey of Frieren, a mage who reflects on her past adventures with her hero party and seeks to understand humanity.</p>
+    </div>
+
+    <div class="anime-card">
+      <img src="Dan Da Dan.jpg" alt="Dan Da Dan">
+      <h2>Dan Da Dan</h2>
+      <p>Follow the story of two high school students who get caught up in a battle between supernatural forces.</p>
+    </div>
+    
+    <div class="anime-card">
+      <img src="Gintama.jpg" alt="Gintama">
+      <h2>Gintama</h2>
+      <p>A unique blend of action, comedy, and drama set in an alternate-history Edo period where aliens have invaded.</p>
+    </div>
+    
+    <div class="anime-card">
+      <img src="Fullmetal Alchemist.jpg" alt="Fullmetal Alchemist">
+      <h2>Fullmetal Alchemist</h2>
+      <p>Follow the journey of two brothers who use alchemy in their quest to find the Philosopher's Stone and restore their bodies.</p>
+    </div>
+
+    <div class="anime-card">
+      <img src="Haikyuu!!.jpg" alt="Haikyuu!!">
+      <h2>Haikyuu!!</h2>
+      <p>A story about teamwork and determination as a high school volleyball team strives to be the best in Japan.</p>
+    </div>
+
+    <div class="anime-card">
+      <img src="Villand Saga.jpg" alt="Vinland Saga">
+      <h2>Vinland Saga</h2>
+      <p>Follow the journey of Thorfinn, a young Viking warrior, as he seeks revenge against his father's killer.</p>
+    </div>
+
+    <div class="anime-card">
+      <img src="The Apothecary Diaries.jpg" alt="The Apothecary Diaries">
+      <h2>The Apothecary Diaries</h2>
+      <p>Follow the story of a young girl who becomes an apothecary and navigates the complexities of the imperial court.</p>
+    </div>
+
+    <div class="anime-card">
+      <img src="Your Name.jpg" alt="Jujutsu Kaisen">
+      <h2>Jujutsu Kaisen</h2>
+      <p>Dark curses, powerful sorcerers, and breathtaking battles — a modern shonen masterpiece.</p>
+    </div>
+
+    <div class="anime-card">
+      <img src="The Dangers in My Heart.jpg" alt="The Dangers in My Heart">
+      <h2>The Dangers in My Heart</h2>
+      <p>A darkly comedic take on the life of a middle school boy who has a crush on a popular girl.</p>
+    </div>
+    
+    <div class="anime-card">
+      <img src="My Teen Romantic Comedy.jpg" alt="Spy x Family">
+      <h2>Spy x Family</h2>
+      <p>A spy, an assassin, and a telepath form an unlikely family in this hilarious action series.</p>
+    </div>
+    
+    <div class="anime-card">
+      <img src="Bleach.jpg" alt="Bleach">
+      <h2>Bleach</h2>
+      <p>Follow Ichigo Kurosaki as he gains the powers of a Soul Reaper and battles evil spirits.</p>
+    </div>
+
+    <div class="anime-card">
+      <img src="My Hero Academia .jpg" alt="My Hero Academia">
+      <h2>My Hero Academia</h2>
+      <p>In a world where superpowers are the norm, follow Izuku Midoriya's journey to become a hero.</p>
+    </div>
+
+    <div class="anime-card">
+      <img src="Campfire Cooking in Another World with My Absurd Skill.jpg" alt="Campfire Cooking in Another World with My Absurd Skill">
+      <h2>Campfire Cooking in Another World with My Absurd Skill</h2>
+      <p>Follow the adventures of a modern-day chef who is transported to a fantasy world and uses his cooking skills to survive.</p>
+    </div>
+
+    <div class="anime-card">
+      <img src="My Dress Darling.jpg" alt="My Dress-Up Darling">
+      <h2>My Dress Up Darling</h2>
+      <p>A story about a high school boy who discovers his passion for making dolls and the girl who inspires him.</p>
+    </div>
+  </main>
+</body>
+</html>
